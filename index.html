@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, system-ui, sans-serif;
+    }
+    body {
+      background-color: #f0f2f5;
+      color: #1f2937;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+    .avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      margin-bottom: 24px;
+    }
+    .name {
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .intro-desc {
+      color: #4b5563;
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 32px;
+      text-align: justify;
+    }
+    .link-box a {
+      display: inline-block;
+      text-decoration: none;
+      color: #1f2937;
+      border: 1px solid #d1d5db;
+      padding: 8px 16px;
+      border-radius: 8px;
+      margin-right: 12px;
+      margin-bottom: 12px;
+      transition: 0.2s;
+    }
+    .link-box a:hover {
+      background: #e5e7eb;
+    }
+    .section {
+      margin-top: 40px;
+    }
+    .section-title {
+      font-size: 20px;
+      border-left: 4px solid #2563eb;
+      padding-left: 10px;
+      margin-bottom: 16px;
+    }
+    ul {
+      padding-left: 22px;
+      line-height: 1.8;
+      color: #374151;
+    }
+  </style>
+</head>
+<body>
+  <img class="avatar" src="./avatar.png" alt="头像">
+
+  <div class="name">你的昵称</div>
+  <!-- 预留100字简介位置，后续直接替换中间文字 -->
+  <p class="intro-desc">
+    热爱编程与技术探索，长期坚持学习各类开发技术，注重基础积累与项目实战。习惯通过开源项目沉淀经验，日常会整理技术笔记、踩坑总结分享在个人平台。保持耐心与专注力，乐于钻研问题底层逻辑，持续打磨编码能力，期待和更多技术爱好者交流学习，一起共同进步。
+  </p>
+
+  <div class="link-box">
+    <a href="#">邮箱</a>
+    <a href="#">博客</a>
+    <a href="#">Github</a>
+  </div>
+
+  <div class="section">
+    <div class="section-title">技能</div>
+    <ul>
+      <li>技术方向1</li>
+      <li>技术方向2</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-title">项目</div>
+    <ul>
+      <li><a href="#">项目一</a></li>
+      <li><a href="#">项目二</a></li>
+    </ul>
+  </div>
+</body>
+</html>
